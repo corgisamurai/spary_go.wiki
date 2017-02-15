@@ -4,3 +4,5 @@
  - export GOPATH=$HOME/go
  - export GOROOT=''
 
+### MySQL setting
+ - create database spary;
