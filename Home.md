@@ -5,4 +5,6 @@
  - export GOROOT=''
 
 ### MySQL setting
+ - user : root
+ - pass : '' (なし）
  - create database spary;
