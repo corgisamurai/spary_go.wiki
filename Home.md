@@ -1,2 +1,6 @@
 ## Installation
-You can check this page!
+
+### GOPATH, GOROOT setting
+ - export GOPATH=$HOME/go
+ - export GOROOT=''
+
