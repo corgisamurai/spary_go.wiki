@@ -1,4 +1,7 @@
 # developer setting
+
+# go version 1.7.x
+
 ## GOPATH, GOROOT setting
  - write in bash (zash)
   - export EDITOR=vi
