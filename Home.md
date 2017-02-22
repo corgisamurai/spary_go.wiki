@@ -8,6 +8,10 @@
   - export PATH=$PATH:$GOROOT/bin
   - export GOROOT=''
 
+### make src directory
+ - you make directory 'src' in GOPATH directory
+ - ex) /User/pasumaru/go/src
+
 ### MySQL setting
  - user : root
  - pass : '' (なし）
