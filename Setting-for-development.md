@@ -12,9 +12,8 @@
 
 ## make src directory
  - you make directory 'src' in GOPATH directory
- - ex) /User/pasumaru/go/src
+ - {GOPATH}/src/{project.git}
+ - ex) /User/pasumaru/go/src/spary_go
 
 ## MySQL setting
- - user : root
- - pass : '' (なし）
- - create database scary;
+ - Be read 'db/init.go'
