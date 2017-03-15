@@ -17,3 +17,10 @@
 
 ## MySQL setting
  - Be read 'db/init.go'
+
+## Tools for TDD
+ - install fswatch
+   - brew install fswatch
+ - create db for test
+   - mysql -u root -p < db/init.sql
+   - mysql -u root -p < db/create_table.sql
