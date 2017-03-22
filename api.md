@@ -6,7 +6,7 @@
 |/v1/spas      |PUT          |              |id: 温泉ID <br> name: 温泉名 のリスト   |温泉情報の更新 |
 |/v1/spas/:id  |GET          |id: 温泉ID     |id:, name:, address,,,,   |温泉の詳細取得  |
 |/v1/search    |GET          |name:温泉名, place:場所   |   |温泉の検索   |
-|/v1/users/:id |GET          |id: ユーザーID   |   |ユーザー情報の取得 |
-|/v1/users     |POST         |  |   |ユーザー情報の作成 |
-|/v1/users     |PUT          |  |   |ユーザー情報の更新 |
+|/v1/users/:id |GET          |id: ユーザーID   |json { id: <id>, name: <氏名>, email: <メール>, address: <住所> }   |ユーザー情報の取得 |
+|/v1/users     |POST         |json { name: <氏名>, email: <メール>, address: <住所> }| ステータスコード  |ユーザー情報の作成 |
+|/v1/users     |PUT          |json { name: <氏名>, email: <メール>, address: <住所> }| ステータスコード |ユーザー情報の更新 |
 |/v1/users     |DELETE       |  |   |ユーザー情報の削除 |
