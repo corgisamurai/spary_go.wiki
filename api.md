@@ -8,5 +8,5 @@
 |/v1/search    |GET          |name:温泉名, place:場所   |   |温泉の検索   |
 |/v1/users/:id |GET          |id: ユーザーID   |json { id: < id >, name: <氏名>, email: <メール>, address: <住所> }   |ユーザー情報の取得 |
 |/v1/users     |POST         |json { name: <氏名>, email: <メール>, address: <住所> }| ステータスコード  |ユーザー情報の作成 |
-|/v1/users     |PUT          |json { name: <氏名>, email: <メール>, address: <住所> }| ステータスコード |ユーザー情報の更新 |
-|/v1/users     |DELETE       |  |   |ユーザー情報の削除 |
+|/v1/users/:id     |PUT          |json { name: <氏名>, email: <メール>, address: <住所> }| ステータスコード |ユーザー情報の更新 |
+|/v1/users/:id     |DELETE       |  |   |ユーザー情報の削除 |
