@@ -10,3 +10,10 @@
 |/v1/user     |POST         |json { name: <氏名>, email: <メール>, address: <住所> }| ステータスコード  |ユーザー情報の作成 |
 |/v1/user/:id     |PUT          |json { name: <氏名>, email: <メール>, address: <住所> }| ステータスコード |ユーザー情報の更新 |
 |/v1/user/:id     |DELETE       |  |   |ユーザー情報の削除 |
+
+* sample 
+
+```
+# ユーザ登録確認用 curl
+curl -v -H "Accept: application/json" -H "Content-type: application/json" -X POST -d '{"name": "test_name", "email": "test_email", "address": "test_address"}'  http://localhost:8080/v1/user
+```
