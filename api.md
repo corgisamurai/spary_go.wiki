@@ -12,7 +12,7 @@
 |/v1/user/:id     |DELETE       |  |   |ユーザー情報の削除 |
 |/v1/favorite/    |POST   | json { spa_id: <温泉id>, user_id: <ユーザーid> } | 成功: ステータスコード 200, 失敗: ステータスコード 500 | お気に入り登録 |
 |/v1/favorite/:id |DELETE   | | 成功: ステータスコード 200, 失敗: ステータスコード 500 |お気に入り削除 |
-|/v1/comments/:spa_id |GET          |spa_id: 温泉ID   |json { id: < id >, user_id: < ユーザーID >, comment: < コメント > }   |温泉のコメント情報の取得 |
+|/v1/comments/:spa_id |GET          |spa_id: 温泉ID   |json [{ id: < id >, user_id: < ユーザーID >, comment: < コメント > }, ...]   |温泉のコメント情報の取得 |
 |/v1/comment     |POST         |json { spa_id: <温泉ID>, user_id: <ユーザーID>, comment: <コメント> }| ステータスコード  |コメントの作成 |
 |/v1/comment/:id     |PUT          |json { spa_id: <温泉ID>, user_id: <ユーザーID>, comment: <コメント> }| ステータスコード |コメントの更新 |
 |/v1/comment/:id     |DELETE       |  |   |コメントの削除 |
