@@ -10,6 +10,8 @@
 |/v1/user     |POST         |json { name: <氏名>, email: <メール>, address: <住所> }| ステータスコード  |ユーザー情報の作成 |
 |/v1/user/:id     |PUT          |json { name: <氏名>, email: <メール>, address: <住所> }| ステータスコード |ユーザー情報の更新 |
 |/v1/user/:id     |DELETE       |  |   |ユーザー情報の削除 |
+|/v1/favorite/    |POST   | json { spa_id: <温泉id>, user_id: <ユーザーid> } | お気に入り登録 |
+|/v1/favorite/:id |DELETE   | |お気に入り削除 |
 
 * sample 
 
